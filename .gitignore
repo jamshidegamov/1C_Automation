@@ -1,0 +1,31 @@
+# Environment
+.env
+config/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+
+# Data
+input/*
+!input/.gitkeep
+archive/*
+!archive/.gitkeep
+output/*
+!output/.gitkeep
+logs/*.log
+
+# Database
+database/*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

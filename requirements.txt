@@ -1,0 +1,20 @@
+# Core dependencies - Updated versions
+pandas>=2.2.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# Database
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# Telegram
+python-telegram-bot>=20.0
+
+# Scheduling
+schedule>=1.2.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# HTTP requests
+requests>=2.31.0
